@@ -1,0 +1,25 @@
+<html>
+	<head>
+	</head>
+		<body>
+		
+			<script>
+					const cart = [];
+
+					const productNames = ["Kalem", "Defter", "Silgi"];
+					const productPrices = [15, 30, 10];
+
+					cart.push(0);
+					cart.push(2);
+
+					document.write("Sepet:"+"<br>");
+
+					let total = 0;
+					for (let i = 0; i < cart.length; i++) {
+					document.write(productNames[cart[i]]+" "+productPrices[cart[i]]+"<br>")
+					total += productPrices[cart[i]]
+					}
+					document.write(total)
+			</script>		
+		</body>	
+</html>		
